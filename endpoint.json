@@ -1,6 +1,6 @@
 {
-  "tunnelUrl": "https://dryer-chamber-series-exchanges.trycloudflare.com",
-  "lanUrl": "http://192.168.1.144:8765",
-  "altLanUrl": "http://192.168.1.144:8768",
-  "updatedAt": "2026-11-29T09:50:08Z"
+  "tunnelUrl": "https://nowhere-fort-buzz-vampire.trycloudflare.com",
+  "lanUrl": "http://192.168.1.111:8765",
+  "altLanUrl": "http://192.168.1.111:8768",
+  "updatedAt": "2026-11-29T10:22:37Z"
 }
